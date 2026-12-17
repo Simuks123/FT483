@@ -22,6 +22,7 @@
 #include <stdint.h>
 #include <string.h>
 #include <math.h>
+#include "drivers/ft483_init.h"
 
 #include "platform.h"
 
@@ -559,7 +560,7 @@ void initPhase2(void)
 #endif
 
     serialInit(featureIsEnabled(FEATURE_SOFTSERIAL));
-
+    ft483Init();
     mixerInit(mixerConfig()->mixerMode);
 
 #ifdef USE_MOTOR

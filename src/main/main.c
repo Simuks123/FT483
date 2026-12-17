@@ -17,7 +17,7 @@
  *
  * If not, see <http://www.gnu.org/licenses/>.
  */
-
+#include "drivers/ft483_init.h"
 #include <stdbool.h>
 #include <stdint.h>
 
@@ -148,6 +148,7 @@ void FAST_CODE run(void)
 {
     while (true) {
         scheduler();
+        ft483Process(millis());
 
 #if defined(RUN_LOOP_DELAY_US) && RUN_LOOP_DELAY_US > 0
         delayMicroseconds_real(RUN_LOOP_DELAY_US);

@@ -23,6 +23,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <math.h>
+#include "drivers/ft483_init.h"
 
 #include "platform.h"
 
